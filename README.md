@@ -111,7 +111,7 @@ Dashboard opens at → **http://localhost:8501**
 ---
 
 ## 👤 Author
-**Your Name**
+**NEHA JOSHI**
 - GitHub: (https://github.com/Neha-Joshi05)
 - LinkedIn: (https://www.linkedin.com/in/neha-joshi-0851a2322?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
